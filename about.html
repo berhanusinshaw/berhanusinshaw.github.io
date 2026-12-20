@@ -1,694 +1,468 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>About – Berhanu Geremew Sinshaw</title>
-
-  <meta
-    name="description"
-    content="Learn about Berhanu G. Sinshaw, a Ph.D. candidate at UC Merced specializing in hydrology, integrated modeling, and sustainable water resources management."
-  />
-
-  <style>
-    :root {
-      --background: #0b2344;
-      --panel: #14365b;
-      --ink: #f5f8ff;
-      --muted: #c0d0e5;
-      --accent: #8dceff;
-      --border: #355475;
-      --serif: Georgia, "Times New Roman", serif;
-      --sans: "Segoe UI", Arial, Helvetica, sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: linear-gradient(135deg, #081c36 0%, #123e6b 100%);
-      color: var(--ink);
-      font-family: var(--sans);
-      line-height: 1.8;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 5px;
-      border-radius: 2px;
-    }
-
-    .container {
-      width: min(1160px, calc(100% - 64px));
-      margin-inline: auto;
-    }
-
-    .skip-link {
-      position: absolute;
-      top: -100px;
-      left: 16px;
-      z-index: 10;
-      padding: 10px 16px;
-      background: var(--ink);
-      color: #081c36;
-      font-weight: 600;
-      border-radius: 6px;
-    }
-
-    .skip-link:focus {
-      top: 12px;
-    }
-
-    /* Header */
-
-    .site-header {
-      background: #091e39;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 32px;
-      padding: 24px 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-shrink: 0;
-    }
-
-    .brand-mark {
-      color: var(--accent);
-      font-family: var(--serif);
-      font-size: 46px;
-      font-style: italic;
-      line-height: 1;
-    }
-
-    .brand-name {
-      display: block;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .brand-description {
-      display: block;
-      margin-top: 2px;
-      color: var(--muted);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    nav {
-      display: flex;
-      justify-content: flex-end;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    nav a {
-      padding: 6px 0;
-      color: #d5e2f3;
-      border-bottom: 2px solid transparent;
-      font-size: 14px;
-      font-weight: 500;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    nav a:hover,
-    nav a[aria-current="page"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    /* Introduction */
-
-    main {
-      padding: 72px 0;
-    }
-
-    .intro-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
-      align-items: center;
-      gap: 56px;
-    }
-
-    .eyebrow,
-    .section-label {
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow {
-      margin: 0 0 22px;
-    }
-
-    h1,
-    h2 {
-      font-family: var(--serif);
-      font-weight: 400;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(38px, 4.5vw, 60px);
-      letter-spacing: -0.035em;
-      line-height: 1.15;
-    }
-
-    h1 em {
-      color: var(--accent);
-      font-weight: 400;
-    }
-
-    .lead {
-      margin: 28px 0 22px;
-      color: #e0ebf9;
-      font-family: var(--serif);
-      font-size: 24px;
-      line-height: 1.6;
-    }
-
-    .intro-copy {
-      margin: 16px 0 0;
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.85;
-    }
-
-    .intro-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
-    }
-
-    .button {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 46px;
-      padding: 10px 20px;
-      border: 1px solid transparent;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .button-primary {
-      background: var(--accent);
-      color: #081c36;
-    }
-
-    .button-primary:hover {
-      background: #b6dfff;
-    }
-
-    .button-secondary {
-      background: transparent;
-      color: var(--ink);
-      border-color: #6686a8;
-    }
-
-    .button-secondary:hover {
-      background: #1a416b;
-      border-color: var(--accent);
-    }
-
-    /* Affiliation and contact */
-
-    .contact-panel {
-      min-width: 0;
-      padding: 34px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--accent);
-      border-radius: 14px;
-      box-shadow: 0 16px 40px rgba(0, 10, 30, 0.2);
-    }
-
-    .contact-panel h2 {
-      margin: 0 0 14px;
-      font-size: 28px;
-      line-height: 1.35;
-    }
-
-    .affiliation {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .contact-details {
-      margin: 28px 0 0;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
-
-    .contact-details > div + div {
-      margin-top: 22px;
-    }
-
-    .contact-details dt {
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .contact-details dd {
-      margin: 6px 0 0;
-      color: var(--ink);
-      font-size: 15px;
-      overflow-wrap: anywhere;
-    }
-
-    .contact-details a {
-      padding-bottom: 3px;
-      border-bottom: 1px solid var(--accent);
-    }
-
-    .contact-details a:hover {
-      color: var(--accent);
-    }
-
-    /* Education and experience */
-
-    .background-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 32px;
-      margin-top: 64px;
-      padding-top: 40px;
-      border-top: 1px solid var(--border);
-    }
-
-    .background-grid > section {
-      min-width: 0;
-      padding: 32px;
-      background: #102e50;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-    }
-
-    .section-label {
-      margin: 0 0 10px;
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: 30px;
-      line-height: 1.3;
-    }
-
-    .timeline {
-      margin: 30px 0 0;
-      padding: 0 0 0 23px;
-      border-left: 1px solid #58789b;
-      list-style: none;
-    }
-
-    .timeline li {
-      position: relative;
-      padding-bottom: 30px;
-    }
-
-    .timeline li:last-child {
-      padding-bottom: 0;
-    }
-
-    .timeline li::before {
-      content: "";
-      position: absolute;
-      top: 9px;
-      left: -28px;
-      width: 9px;
-      height: 9px;
-      background: var(--accent);
-      border-radius: 50%;
-      box-shadow: 0 0 0 4px #102e50;
-    }
-
-    .timeline .date {
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-    }
-
-    .timeline h3 {
-      margin: 7px 0 6px;
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 19px;
-      font-weight: 600;
-      line-height: 1.5;
-    }
-
-    .timeline p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    /* Footer */
-
-    .site-footer {
-      padding: 28px 0;
-      background: #091e39;
-      border-top: 1px solid var(--border);
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .site-footer p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .site-footer .footer-tagline {
-      color: var(--ink);
-      font-family: var(--serif);
-      font-size: 17px;
-    }
-
-    /* Responsive layout */
-
-    @media (max-width: 1000px) {
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-      }
-
-      nav {
-        justify-content: flex-start;
-      }
-
-      .intro-grid {
-        gap: 32px;
-      }
-
-      .contact-panel {
-        padding: 26px;
-      }
-
-      .background-grid > section {
-        padding: 26px;
-      }
-    }
-
-    @media (max-width: 700px) {
-      .container {
-        width: calc(100% - 40px);
-      }
-
-      main {
-        padding: 44px 0;
-      }
-
-      nav {
-        gap: 10px 18px;
-      }
-
-      .intro-grid,
-      .background-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .intro-grid {
-        gap: 36px;
-      }
-
-      .lead {
-        font-size: 22px;
-      }
-
-      .contact-panel,
-      .background-grid > section {
-        padding: 24px;
-      }
-
-      .background-grid {
-        gap: 24px;
-        margin-top: 40px;
-        padding-top: 32px;
-      }
-
-      .section-title {
-        font-size: 28px;
-      }
-
-      .footer-inner {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      * {
-        transition: none !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About – Berhanu Geremew Sinshaw</title>
+<meta name="description" content="Berhanu G. Sinshaw – hydrologist and water resources engineer working on groundwater and integrated surface water–groundwater modeling.">
+
+<style>
+/* colors */
+:root {
+  --dark: #091e39;
+  --panel: #14365b;
+  --card: #102e50;
+  --text: #f5f8ff;
+  --grey: #c0d0e5;
+  --blue: #8dceff;
+  --line: #355475;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.8;
+  color: var(--text);
+  background: linear-gradient(135deg, #081c36, #123e6b);
+}
+
+a { color: inherit; text-decoration: none; }
+
+h1, h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ---------- header ---------- */
+header {
+  background: var(--dark);
+  border-bottom: 1px solid var(--line);
+}
+
+header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.logo { display: flex; align-items: center; gap: 14px; }
+.logo .b { font: italic 46px Georgia, serif; color: var(--blue); line-height: 1; }
+.logo strong { display: block; font-size: 16px; }
+.logo small {
+  display: block;
+  font-size: 10px;
+  color: var(--grey);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+nav a {
+  margin-left: 20px;
+  font-size: 14px;
+  color: #d5e2f3;
+  padding-bottom: 4px;
+}
+nav a:hover, nav a.active {
+  color: var(--blue);
+  border-bottom: 2px solid var(--blue);
+}
+
+/* ---------- intro ---------- */
+main { padding: 72px 0; }
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.small-title {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin: 0 0 18px;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.15;
+  margin: 0;
+}
+h1 em { color: var(--blue); }
+
+.from { color: var(--grey); font-size: 15px; margin: 16px 0 0; }
+
+.lead {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  line-height: 1.6;
+  color: #e0ebf9;
+  margin: 26px 0 18px;
+}
+
+.intro p.text { color: var(--grey); margin: 14px 0 0; }
+
+.tag {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #b6dfff;
+  color: #081c36;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.buttons { margin-top: 28px; }
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  margin: 0 8px 8px 0;
+  border: 1px solid #6686a8;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.btn:hover { background: #1a416b; border-color: var(--blue); }
+.btn.main { background: var(--blue); color: #081c36; border-color: var(--blue); }
+.btn.main:hover { background: #b6dfff; }
+
+/* contact box on the right */
+.contact {
+  padding: 32px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--blue);
+  border-radius: 14px;
+}
+.contact h2 { font-size: 28px; margin: 0 0 10px; }
+.contact .uni { color: var(--grey); font-size: 14px; margin: 0; }
+.contact hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+.contact .label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: var(--blue);
+  text-transform: uppercase;
+  margin: 16px 0 2px;
+}
+.contact a { border-bottom: 1px solid var(--blue); }
+.contact a:hover { color: var(--blue); }
+
+/* ---------- skills ---------- */
+.skills {
+  margin-top: 64px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.skills h2, .box h2 { font-size: 30px; margin: 0; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 26px;
+}
+.card {
+  padding: 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.card h3 { font-size: 17px; margin: 0 0 8px; }
+.card p { font-size: 14px; color: var(--grey); margin: 0; line-height: 1.7; }
+
+.tools { margin-top: 24px; }
+.tools span {
+  display: inline-block;
+  padding: 3px 12px;
+  margin: 0 6px 10px 0;
+  font-size: 13px;
+  background: var(--panel);
+  border: 1px solid #4a6d92;
+  border-radius: 20px;
+}
+
+/* ---------- experience / education ---------- */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 64px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.box {
+  padding: 30px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.timeline {
+  list-style: none;
+  margin: 28px 0 0;
+  padding-left: 22px;
+  border-left: 1px solid #58789b;
+}
+.timeline li { position: relative; padding-bottom: 28px; }
+.timeline li:last-child { padding-bottom: 0; }
+/* little dot on the line */
+.timeline li:before {
+  content: "";
+  position: absolute;
+  left: -27px;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.timeline .date { font-size: 11px; font-weight: 600; letter-spacing: 1px; color: var(--blue); }
+.timeline h3 { font-size: 18px; margin: 4px 0; }
+.timeline p { font-size: 14px; color: var(--grey); margin: 0; }
+
+/* ---------- footer ---------- */
+footer {
+  background: var(--dark);
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+}
+footer .wrap { display: flex; justify-content: space-between; }
+footer p { margin: 0; font-size: 13px; color: var(--grey); }
+footer .quote { font-family: Georgia, serif; font-size: 17px; color: var(--text); }
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 1000px) {
+  header .wrap { flex-direction: column; align-items: flex-start; gap: 16px; }
+  nav a { margin: 0 18px 0 0; }
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 700px) {
+  .wrap { padding: 0 20px; }
+  main { padding: 44px 0; }
+  h1 { font-size: 38px; }
+  .lead { font-size: 21px; }
+  .intro, .two-col, .cards { grid-template-columns: 1fr; }
+  .contact, .box { padding: 24px; }
+  footer .wrap { flex-direction: column; gap: 6px; }
+}
+</style>
 </head>
 
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">b.</span>
+<header>
+  <div class="wrap">
+    <a href="index.html" class="logo">
+      <span class="b">b.</span>
+      <span>
+        <strong>Berhanu G. Sinshaw</strong>
+        <small>Computational Hydrology and Environmental Systems</small>
+      </span>
+    </a>
 
-        <span>
-          <span class="brand-name">Berhanu G. Sinshaw</span>
-          <span class="brand-description">
-           Computational Hydrology and Environmental Systems 
-          </span>
-        </span>
-      </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="blog.html">Blog</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="CV/CV_Berhanu_Sinshaw.pdf" target="_blank">CV ↗</a>
+    </nav>
+  </div>
+</header>
 
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a href="research.html">Research</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="blog.html">Blog</a>
-        <a href="news.html">News</a>
-        <a href="contact.html">Contact</a>
-        <a
-          href="CV/CV_Berhanu_Sinshaw.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-        >CV ↗</a>
-      </nav>
-    </div>
-  </header>
+<main class="wrap">
 
-  <main id="main" class="container">
-    <section class="intro-grid" aria-labelledby="about-title">
-      <div>
-        <p class="eyebrow">About me</p>
+  <!-- intro + contact -->
+  <div class="intro">
+    <div>
+      <p class="small-title">Hydrologist · Groundwater &amp; water resources modeler</p>
 
-<h1 id="about-title">
-  From the Upper Blue Nile <span role="img" aria-label="Ethiopia">🇪🇹</span><br />
-  <em>to the Central Valley <span role="img" aria-label="United States">🇺🇸</span></em>
-</h1>
+      <h1>Groundwater models that<br><em>support real water decisions</em></h1>
 
-        <p class="lead">
-          My work is grounded in a simple question: how can a better
-          understanding of water lead to better decisions?
-        </p>
+      <p class="from">From the Upper Blue Nile 🇪🇹 to California’s Central Valley 🇺🇸</p>
 
-        <p class="intro-copy">
-          I’m Berhanu Geremew Sinshaw, a Ph.D. candidate and Graduate
-          Research Assistant in Environmental Systems at the University
-          of California, Merced. I work in the Forest Ecohydrology &amp;
-          Watershed Systems (FEWS) Lab, co-advised by Professor Safeeq
-          Khan and Professor Joshua Viers.
-        </p>
-
-        <p class="intro-copy">
-          My expertise lies in integrated hydrological modeling,
-          climate change impacts on water systems, managed aquifer
-          recharge, and sustainable groundwater management in arid
-          and semi-arid regions.
-        </p>
-
-        <div class="intro-actions">
-          <a class="button button-primary" href="research.html">
-            Explore my research
-          </a>
-          <a
-            class="button button-secondary"
-            href="CV/CV_Berhanu_Sinshaw.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View CV ↗
-          </a>
-        </div>
-      </div>
-
-      <aside class="contact-panel" aria-labelledby="contact-title">
-        <p class="eyebrow">Affiliation &amp; contact</p>
-
-        <h2 id="contact-title">
-          University of California Merced, United States
-        </h2>
-
-        <p class="affiliation">
-          Environmental Systems · FEWS Lab<br />
-          Hydrology &amp; Water Resources Engineering
-        </p>
-
-        <dl class="contact-details">
-          <div>
-            <dt>Email</dt>
-            <dd>
-              <a href="mailto:bsinshaw@ucmerced.edu">
-                bsinshaw@ucmerced.edu
-              </a>
-            </dd>
-          </div>
-
-          <div>
-            <dt>Office</dt>
-            <dd>
-              SRE 424-02<br />
-              University of California, Merced 
-            </dd>
-          </div>
-        </dl>
-      </aside>
-    </section>
-
-    <div class="background-grid">
-      <section aria-labelledby="education-title">
-        <p class="section-label">Learning across water systems</p>
-
-        <h2 id="education-title" class="section-title">
-          Educational background
-        </h2>
-
-        <ol class="timeline">
-          <li>
-            <span class="date">2022 — PRESENT</span>
-            <h3>Ph.D. candidate, Environmental Systems</h3>
-            <p>
-              Concentration in Hydrology and Water Resources Engineering<br />
-              University of California, Merced
-            </p>
-          </li>
-
-          <li>
-            <span class="date">2022</span>
-            <h3>Ph.D. coursework</h3>
-            <p>
-              Water Resources Engineering &amp; Management<br />
-              Bahir Dar University, Ethiopia
-            </p>
-          </li>
-
-          <li>
-            <span class="date">2018</span>
-            <h3>M.S., Hydraulic and Water Resources Engineering</h3>
-            <p>Bahir Dar University</p>
-          </li>
-
-          <li>
-            <span class="date">2014</span>
-            <h3>B.S., Water Resources and Irrigation Management</h3>
-            <p>Wollega University</p>
-          </li>
-        </ol>
-      </section>
-
-      <section aria-labelledby="experience-title">
-        <p class="section-label">Research, teaching &amp; field insight</p>
-
-        <h2 id="experience-title" class="section-title">
-          Previous experience
-        </h2>
-
-        <ol class="timeline">
-          <li>
-            <span class="date">2019 — 2022</span>
-            <h3>Hydrological Data Collection Advisor</h3>
-            <p>
-              PIRE Citizen Science Project<br />
-              Bahir Dar University, Ethiopia
-            </p>
-          </li>
-
-          <li>
-            <span class="date">2018 — 2022</span>
-            <h3>Lecturer</h3>
-            <p>University of Gondar, Ethiopia </p>
-          </li>
-
-          <li>
-            <span class="date">2016 — 2018</span>
-            <h3>Assistant Lecturer</h3>
-            <p>University of Gondar, Ethiopia </p>
-          </li>
-
-          <li>
-            <span class="date">2015 — 2016</span>
-            <h3>Assistant Lecturer</h3>
-            <p>Dilla University, Ethiopia </p>
-          </li>
-        </ol>
-      </section>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-tagline">
-        Hydrology, with the whole system in mind.
+      <p class="lead">
+        I build and calibrate groundwater and integrated surface water–groundwater
+        models, and turn the results into clear guidance for water managers.
       </p>
 
-      <p>© 2026 Berhanu G. Sinshaw</p>
+      <p class="text">
+        I’m Berhanu Geremew Sinshaw, a hydrologist and water resources engineer with
+        8+ years of experience in groundwater and surface water modeling, field
+        monitoring, and applied research. At UC Merced I developed a regional
+        integrated model of the Tulare Lake Basin to quantify groundwater budgets and
+        test management options such as managed aquifer recharge, land repurposing,
+        and pumping limits, in support of SGMA planning.
+      </p>
+
+      <p class="text">
+        Before coming to Merced, I spent six years as a lecturer and researcher in
+        Ethiopia. I led a funded project as principal investigator and helped run a
+        community water-monitoring network in data-scarce watersheds.
+      </p>
+
+      <span class="tag">Available Spring 2027 · open to groundwater modeling &amp; water resources roles</span>
+
+      <div class="buttons">
+        <a class="btn main" href="CV/CV_Berhanu_Sinshaw.pdf" target="_blank">Download résumé ↗</a>
+        <a class="btn" href="contact.html">Get in touch</a>
+        <a class="btn" href="research.html">Projects &amp; publications</a>
+      </div>
     </div>
-  </footer>
+
+    <div class="contact">
+      <p class="small-title">Contact</p>
+      <h2>Berhanu G. Sinshaw</h2>
+      <p class="uni">
+        Ph.D. Candidate, Environmental Systems<br>
+        Hydrology &amp; Water Resources Engineering<br>
+        University of California, Merced
+      </p>
+
+      <hr>
+
+      <p class="label">Email</p>
+      <a href="mailto:gsinshaw2000@gmail.com">gsinshaw2000@gmail.com</a><br>
+      <a href="mailto:bsinshaw@ucmerced.edu">bsinshaw@ucmerced.edu</a>
+
+      <p class="label">LinkedIn</p>
+      <a href="https://www.linkedin.com/in/berhanu-g-sinshaw-75a595127/" target="_blank">berhanu-g-sinshaw</a>
+
+      <p class="label">Location</p>
+      Merced, California
+    </div>
+  </div>
+
+  <!-- what I can do -->
+  <div class="skills">
+    <p class="small-title">What I bring to a team</p>
+    <h2>Core skills</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Integrated SW–GW modeling</h3>
+        <p>Regional groundwater and surface water models, calibrated with PEST++ and run under climate and management scenarios.</p>
+      </div>
+      <div class="card">
+        <h3>Groundwater sustainability</h3>
+        <p>SGMA water budgets, streamflow depletion, managed aquifer recharge, and land repurposing.</p>
+      </div>
+      <div class="card">
+        <h3>Data analysis</h3>
+        <p>Python and R workflows, time series, GIS and remote sensing, and machine learning for hydrologic parameters.</p>
+      </div>
+      <div class="card">
+        <h3>Field work &amp; outreach</h3>
+        <p>Installing monitoring stations, writing technical reports, and running workshops with stakeholders.</p>
+      </div>
+    </div>
+
+    <div class="tools">
+      <span>MODFLOW</span>
+      <span>C2VSim</span>
+      <span>Groundwater Vistas</span>
+      <span>SWAT+ / gwflow</span>
+      <span>HEC-RAS</span>
+      <span>HBV</span>
+      <span>PEST++</span>
+      <span>Python</span>
+      <span>R</span>
+      <span>ArcGIS Pro</span>
+      <span>QGIS</span>
+      <span>Google Earth Engine</span>
+    </div>
+  </div>
+
+  <!-- experience and education -->
+  <div class="two-col">
+
+    <div class="box">
+      <p class="small-title">Research, teaching &amp; field work</p>
+      <h2>Experience</h2>
+
+      <ul class="timeline">
+        <li>
+          <span class="date">2022 – PRESENT</span>
+          <h3>Graduate Research Assistant</h3>
+          <p>University of California, Merced<br>
+          Integrated SW–GW model of the Tulare Lake Basin, groundwater budgets,
+          recharge and SGMA scenarios, streamflow depletion, and Sierra Nevada
+          monitoring stations.</p>
+        </li>
+        <li>
+          <span class="date">2016 – 2022</span>
+          <h3>Lecturer and Researcher</h3>
+          <p>University of Gondar, Ethiopia<br>
+          PI on a funded water resources and climate adaptation project. Taught
+          hydrology and water resources courses and co-authored 20+ papers.</p>
+        </li>
+        <li>
+          <span class="date">2019 – 2022</span>
+          <h3>Hydrological Data Collection Advisor</h3>
+          <p>NSF-PIRE Citizen Science Project, Upper Blue Nile Basin<br>
+          Helped set up a community network for rainfall, streamflow,
+          groundwater level, and water quality data.</p>
+        </li>
+        <li>
+          <span class="date">2015 – 2016</span>
+          <h3>Assistant Lecturer</h3>
+          <p>Dilla University, Ethiopia</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <p class="small-title">Training</p>
+      <h2>Education</h2>
+
+      <ul class="timeline">
+        <li>
+          <span class="date">2022 – 2027 (EXPECTED)</span>
+          <h3>Ph.D., Environmental Systems</h3>
+          <p>Hydrology and Water Resources Engineering<br>University of California, Merced</p>
+        </li>
+        <li>
+          <span class="date">2018</span>
+          <h3>M.S., Hydraulic and Water Resources Engineering</h3>
+          <p>Bahir Dar University, Ethiopia</p>
+        </li>
+        <li>
+          <span class="date">2014</span>
+          <h3>B.S., Water Resources and Irrigation Management</h3>
+          <p>Wollega University, Ethiopia</p>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="quote">Hydrology, with the whole system in mind.</p>
+    <p>© 2026 Berhanu G. Sinshaw</p>
+  </div>
+</footer>
+
 </body>
 </html>
